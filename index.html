@@ -1,20 +1,36 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en-GB" data-theme="light">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Abderraouffe Larbi — Chargé Achat &amp; MGX</title>
-<meta name="description" content="Abderraouffe Larbi — Chargé Achat &amp; MGX at SARL FECO Information Technology (Algeria). Procurement, general services, supply chain management and process improvement.">
+<title>Abderraouffe Larbi — Chargé Achat &amp; MGX | Procurement &amp; General Services</title>
+<meta name="description" content="Abderraouffe Larbi, Chargé Achat &amp; MGX at FECO Information Technology (Algeria): supplier evaluation, purchasing, asset traceability and process improvement.">
 <meta name="author" content="Abderraouffe Larbi">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#f3f0e8">
 <link rel="canonical" href="https://abderraouflarbi.netlify.app/">
+<!-- Social sharing preview (LinkedIn, WhatsApp, X, Facebook) -->
 <meta property="og:type" content="profile">
+<meta property="og:locale" content="en_GB">
 <meta property="og:url" content="https://abderraouflarbi.netlify.app/">
 <meta property="og:site_name" content="Abderraouffe Larbi">
 <meta property="og:title" content="Abderraouffe Larbi — Chargé Achat &amp; MGX">
-<meta property="og:description" content="Building structured operations. Strengthening procurement. Creating traceable processes.">
-<meta name="twitter:card" content="summary">
+<meta property="og:description" content="Procurement and general services at FECO Information Technology, Algeria: supplier evaluation, purchasing coordination, asset traceability and documented, repeatable processes.">
+<meta property="profile:first_name" content="Abderraouffe">
+<meta property="profile:last_name" content="Larbi">
+<!-- Preview image (placeholder path): upload a 1200 × 630 PNG named og-image.png next to index.html.
+     Until that file exists, shared links simply appear without a picture; nothing else is affected. -->
+<meta property="og:image" content="https://abderraouflarbi.netlify.app/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Abderraouffe Larbi, Chargé Achat &amp; MGX">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Abderraouffe Larbi — Chargé Achat &amp; MGX">
+<meta name="twitter:description" content="Procurement and general services at FECO Information Technology, Algeria: supplier evaluation, purchasing coordination, asset traceability and documented, repeatable processes.">
+<meta name="twitter:image" content="https://abderraouflarbi.netlify.app/og-image.png">
+<meta name="twitter:image:alt" content="Abderraouffe Larbi, Chargé Achat &amp; MGX">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f1317'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='28' fill='%23f3f0e8'%3EAL%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -44,7 +60,7 @@
 :root{
   color-scheme:light;
   --paper:#f3f0e8; --paper-2:#ebe6da; --card:#faf8f3; --card-hi:#fdfcf8;
-  --ink:#0f1317; --body:#3b414a; --muted:#6b717b; --rule:#d8d1c3; --rule-hi:#cdc4b2;
+  --ink:#0f1317; --body:#3b414a; --muted:#626872; --rule:#d8d1c3; --rule-hi:#cdc4b2;
   --orange:#d4521c;
   /* the two dark chapters: The route and Contact */
   --deep:#0f1317; --deep-ink:#f3f0e8; --deep-body:#c9c4b8; --deep-label:#9b968b; --deep-em:#8c877c; --deep-rule:#2b3138;
@@ -83,6 +99,7 @@ img{display:block;max-width:100%}
 a{color:inherit}
 ul,ol{list-style:none}
 button{font:inherit;color:inherit}
+[hidden]{display:none!important}
 ::selection{background:var(--ink);color:var(--paper)}
 :focus-visible{outline:2px solid var(--orange);outline-offset:3px}
 [tabindex="-1"]:focus{outline:none}
@@ -103,10 +120,12 @@ em{font-style:italic;font-weight:400}
 h3 .amp,dt .amp,.role .amp{font-weight:600}
 
 /* Section head: number + name, then the title */
-.head{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(32px,5vw,80px);align-items:end;margin-bottom:clamp(48px,6vw,88px)}
+.head{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(32px,5vw,80px);row-gap:clamp(18px,2vw,26px);align-items:end;margin-bottom:clamp(48px,6vw,88px)}
 .kicker{display:flex;gap:14px;align-items:baseline}
 .kicker .num{font-size:20px}
 .head h2{max-width:13em}
+/* one plain sentence under a title, where a section needs framing */
+.intro{grid-column:2;max-width:34em;font-size:18px;line-height:1.6}
 
 /* Text that rolls to a second copy on hover (links and buttons) */
 .roll{display:inline-block;overflow:hidden;vertical-align:top;height:1.5em;line-height:1.5}
@@ -229,6 +248,8 @@ html[data-theme="dark"] .theme-btn .i-moon{opacity:1;transform:none}
 .stop .num{display:block;margin-bottom:40px;font-size:24px}
 .stop h3{margin-bottom:10px;font-size:21px}
 .stop p{font-size:15px}
+/* titles of different lengths: the descriptions still start on one line across the route */
+@supports (grid-template-rows:subgrid){.stop{display:grid;grid-row:span 3;grid-template-rows:subgrid;align-content:start}}
 .route-end{margin-top:clamp(48px,6vw,80px);color:var(--deep-ink);font-family:var(--serif);font-size:clamp(26px,3vw,40px);line-height:1.15}
 .route-end em{color:var(--orange)}
 
@@ -260,7 +281,22 @@ html[data-theme="dark"] .theme-btn .i-moon{opacity:1;transform:none}
 .edu p{margin-top:6px;font-size:15.5px}
 .edu .label{text-align:right}
 
-/* ── Selected work: cards lift gently on hover ── */
+/* ── Selected work: three case studies in the experience layout, then three cards ── */
+.studies{border-top:1px solid var(--rule)}
+.study{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:28px clamp(32px,5vw,80px);padding:clamp(40px,5vw,60px) 0;border-bottom:1px solid var(--rule)}
+.study-id .kicker{margin-bottom:clamp(14px,2vw,22px)}
+.study-id .kicker .num{font-size:24px}
+.study h3{font-size:clamp(26px,2.6vw,36px);line-height:1.15;margin-bottom:clamp(24px,3vw,34px)}
+.study-body{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(24px,3.4vw,48px)}
+.study-body dt{margin-bottom:8px}
+.study-body dd{font-size:16px}
+/* optional document preview, hidden until an anonymised image is added */
+.study-fig{grid-column:2}
+.study-fig img,.study-ph{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:4px;background:var(--card)}
+.study-ph{display:grid;place-content:center;gap:6px;aspect-ratio:16/9;padding:24px;font-size:14.5px;color:var(--muted);text-align:center}
+.study-fig figcaption{margin-top:10px;font-size:13.5px;color:var(--muted)}
+.cases-h{margin:clamp(56px,7vw,88px) 0 20px}
+/* the three short projects: cards lift gently on hover */
 .cases{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .cases>li{display:flex}
 .case{flex:1;display:flex;flex-direction:column;min-height:280px;padding:26px 26px 28px;background:var(--card);border:1px solid var(--rule);border-radius:4px;transition:transform .8s var(--ease),box-shadow .8s var(--ease),border-color .5s,background-color .5s}
@@ -274,6 +310,7 @@ html[data-theme="dark"] .theme-btn .i-moon{opacity:1;transform:none}
 .ulink{display:inline-flex;align-items:center;gap:10px;padding-bottom:4px;border-bottom:1px solid var(--orange);font-weight:600;color:var(--ink);text-decoration:none}
 .ulink svg{width:16px;height:16px;transition:transform .5s var(--ease)}
 .ulink:hover svg{transform:translateX(5px)}
+.steps-h{margin-bottom:16px}
 .steps{counter-reset:s;border-top:1px solid var(--rule)}
 .steps li{counter-increment:s;display:grid;grid-template-columns:64px minmax(0,1fr);padding:22px 0;border-bottom:1px solid var(--rule);font-size:18px;color:var(--ink)}
 .steps li::before{content:counter(s,decimal-leading-zero);font-family:var(--serif);font-style:italic;color:var(--orange)}
@@ -348,8 +385,11 @@ kbd{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 
 /* ── Responsive ── */
 @media (max-width:1060px){.nav ul{gap:0}.nav a.l{padding:8px 10px;font-size:13.5px}}
 @media (max-width:960px){
-  .head,.split,.role-row{grid-template-columns:1fr;gap:20px}
+  .head,.split,.role-row,.study{grid-template-columns:1fr;gap:20px}
   .head{align-items:start}
+  .intro,.study-fig{grid-column:auto}
+  .study-id{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 24px}
+  .study-id .kicker{margin-bottom:0}
   .hero-grid{grid-template-columns:1fr}
   .facts,.figures{grid-template-columns:1fr 1fr;row-gap:28px}
   .facts>div:nth-child(3){padding-left:0;border-left:0}
@@ -387,6 +427,8 @@ kbd{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 
   .wm{font-size:19vw;white-space:normal}
   .wm-l{display:block}
   .case{min-height:0}
+  .study-body{grid-template-columns:1fr;gap:22px}
+  .intro{font-size:17px}
   .lens{--ls:118px}
   .cmdk-panel{left:0;top:auto;bottom:0;width:100%;border-radius:26px 26px 0 0;padding-bottom:env(safe-area-inset-bottom);transform:translateY(40px)}
   .cmdk[open] .cmdk-panel{transform:none}
@@ -451,16 +493,85 @@ html.vt-jump::view-transition-new(root){animation:vt-in .95s cubic-bezier(.16,1,
 @keyframes vt-out{to{opacity:0;transform:scale(.94);filter:blur(12px)}}
 @keyframes vt-in{from{opacity:0;transform:translateY(70px) scale(1.02);filter:blur(12px)}}
 
+/* ═══ Print and Save as PDF: one clean, light document in either theme ═══ */
+@page{size:A4;margin:14mm 14mm 16mm}
 @media print{
-  .nav,.skip,.lens,.cmdk,.toast{display:none!important}
-  html.stack main>section{position:static!important;transform:none!important;clip-path:none!important}
-  html.stack main>section::after{display:none}
-  html.motion [data-r],html.motion .sp .wi,html.motion [data-fill] .fw,html.motion .wm .ch{opacity:1!important;transform:none!important;filter:none!important}
+  :root,:root[data-theme]{color-scheme:light;
+    --paper:#fff; --paper-2:#fff; --card:#fff; --card-hi:#fff;
+    --ink:#0f1317; --body:#30353c; --muted:#5a6069; --rule:#dcd6ca; --rule-hi:#cdc4b2; --orange:#c4491a;
+    --deep:#fff; --deep-ink:#0f1317; --deep-body:#30353c; --deep-label:#5a6069; --deep-em:#6b717b; --deep-rule:#dcd6ca}
+  html{-webkit-print-color-adjust:exact;print-color-adjust:exact;scroll-padding-top:0}
+  body{font-size:10.5pt;line-height:1.5;background:#fff}
+  .nav,.skip,.lens,.cmdk,.toast,.ctas,.copy,.study-fig,.foot p:last-child,.c-grid>div:last-child{display:none!important}
+  main>section{position:static!important;transform:none!important;clip-path:none!important;min-height:0!important}
+  main>section::after{display:none!important}
+  html.motion [data-r],html.motion .sp .wi,html.motion [data-fill] .fw,html.motion .wm .ch,html.motion .hero .ch,
+  html.motion .hero .wrap>.label,html.motion .hero-grid>div,html.motion .facts>div{opacity:1!important;transform:none!important;filter:none!important;animation:none!important}
+  .hero h1 .ln{transform:none!important}
+  .hero{padding:0 0 14pt!important;overflow:visible}
+  .hero h1{font-size:52pt!important;margin-bottom:14pt}
+  .hero-grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:18pt;padding-top:6pt}
+  .hero .label{margin-bottom:12pt}
+  .lede{font-size:11pt;margin-bottom:0}
+  .facts{grid-template-columns:repeat(4,1fr);margin-top:18pt}
+  .facts>div:nth-child(3){padding-left:12pt;border-left:1px solid var(--rule)}
+  .sec,.route-in{padding:16pt 0!important}
+  .contact{display:block;padding:16pt 0 0!important}
+  .head{margin-bottom:12pt}
+  h2{font-size:22pt}
+  .big{font-size:14pt;margin-bottom:12pt}
+  .intro{font-size:10.5pt}
+  .trio{grid-template-columns:repeat(3,1fr);margin-top:14pt}
+  .trio h3{font-size:12pt}
+  .trio p{font-size:9.5pt}
+  /* the route in one band of five, as on screen */
+  .track{grid-template-columns:repeat(5,minmax(0,1fr))}
+  .stop,.stop+.stop{padding:10pt 8pt 10pt 0;border-bottom:0}
+  .stop+.stop{padding-left:8pt;border-left:1px solid var(--deep-rule)}
+  .stop .num{margin-bottom:8pt;font-size:13pt}
+  .stop h3{font-size:11pt}
+  .stop p{font-size:8.5pt}
+  .route-end{margin-top:14pt;font-size:15pt}
+  /* experience and case studies keep their two columns */
+  .role-row,.study{grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:8pt 18pt;padding:14pt 0}
+  .role-row h3,.study h3{font-size:15pt;margin-bottom:6pt}
+  .when{font-size:12pt}
+  .when small{font-size:8.5pt}
+  .study-id{display:block}
+  .study-id .kicker{margin-bottom:6pt}
+  .study-id .kicker .num{font-size:14pt}
+  .study-body{gap:10pt 18pt}
+  .study-body dd,.ticks li{font-size:9.5pt}
+  .ticks li{margin-top:4pt}
+  .figures{grid-template-columns:repeat(4,1fr);margin-top:16pt}
+  .figures dd{font-size:28pt}
+  .list>div,.edu>li{padding:10pt 0}
+  .edu>li{grid-template-columns:minmax(0,3fr) minmax(0,7fr) max-content}
+  .list dt{font-size:12pt}
+  .edu h3{font-size:12pt}
+  .cases-h{margin:16pt 0 8pt}
+  .cases{grid-template-columns:repeat(3,1fr);gap:8pt}
+  .case{padding:12pt}
+  .case-top{padding-bottom:12pt}
+  .case h3{font-size:12pt}
+  .case p{font-size:9.5pt}
+  .steps li{padding:8pt 0;font-size:11pt}
+  .contact h2{font-size:30pt}
+  .c-top{margin-top:8pt}
+  .c-sub{font-size:11pt;margin-bottom:10pt}
+  .c-grid{grid-template-columns:repeat(3,1fr);margin-top:14pt}
+  .btn-paper{min-height:0;padding:0;background:none;color:var(--ink);font-size:13pt}
+  .btn-paper svg{display:none}
+  .wm{font-size:30pt!important;padding-top:18pt!important}
+  .foot{padding:10pt 0 0}
+  .case{min-height:0}
+  h2,h3,.head,.kicker,dt,.cases-h,.steps-h{break-after:avoid}
+  .head,.stop,.role-row,.study,.case,.edu>li,.list>div,.figures,.trio>div,.steps li,.c-grid{break-inside:avoid}
 }
 </style>
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Abderraouffe Larbi","jobTitle":"Chargé Achat & MGX","url":"https://abderraouflarbi.netlify.app/","email":"mailto:Abderraouff.larbi@gmail.com","worksFor":{"@type":"Organization","name":"SARL FECO Information Technology"},"address":{"@type":"PostalAddress","addressLocality":"Bordj Bou Arréridj","addressCountry":"DZ"},"knowsLanguage":["ar","fr","en"],"knowsAbout":["Procurement","Supplier management","Supply chain management","Inventory and asset management","Process improvement","Six Sigma"],"sameAs":["https://www.linkedin.com/in/abderraouffe-larbi/"]}
+{"@context":"https://schema.org","@type":"Person","name":"Abderraouffe Larbi","jobTitle":"Chargé Achat & MGX","description":"Procurement and general services at SARL FECO Information Technology, Algeria.","url":"https://abderraouflarbi.netlify.app/","email":"mailto:Abderraouff.larbi@gmail.com","telephone":"+213669400902","worksFor":{"@type":"Organization","name":"SARL FECO Information Technology"},"address":{"@type":"PostalAddress","addressLocality":"Bordj Bou Arréridj","addressCountry":"DZ"},"knowsLanguage":["ar","fr","en"],"knowsAbout":["Procurement","Supplier evaluation","Supplier management","General services","Inventory and asset management","Payment coordination","Process improvement","Six Sigma","Supply chain"],"hasCredential":{"@type":"EducationalOccupationalCredential","name":"CSSC Six Sigma White Belt"},"sameAs":["https://www.linkedin.com/in/abderraouffe-larbi/"]}
 </script>
 </head>
 <body>
@@ -524,12 +635,12 @@ html.vt-jump::view-transition-new(root){animation:vt-in .95s cubic-bezier(.16,1,
     <h1 id="hero-h"><span class="ln"><span>Abderraouffe</span></span><span class="ln"><span><em>Larbi</em></span></span></h1>
     <div class="hero-grid">
       <div>
-        <p class="role">Chargé Achat <span class="amp">&amp;</span> MGX</p>
+        <p class="role" lang="fr">Chargé Achat <span class="amp">&amp;</span> MGX</p>
         <p class="org">SARL FECO Information Technology</p>
-        <ul class="areas" aria-label="Areas of work"><li>Procurement</li><li>General Services</li><li>Supply Chain Management</li><li>Process Improvement</li></ul>
+        <ul class="areas" aria-label="Areas of work"><li>Procurement</li><li>Supplier Management</li><li>General Services</li><li>Process Improvement</li></ul>
       </div>
       <div>
-        <p class="lede">Building structured operations, strengthening procurement and creating traceable processes, with a clear direction toward international supply chain management.</p>
+        <p class="lede">I coordinate procurement and general services, and I build the documented, traceable processes behind them, with a clear direction toward international supply chain management.</p>
         <div class="ctas">
           <a class="btn btn-ink" href="#profile">About me <svg aria-hidden="true"><use href="#arrow"/></svg></a>
           <a class="btn btn-line" href="#contact">Contact</a>
@@ -555,15 +666,15 @@ html.vt-jump::view-transition-new(root){animation:vt-in .95s cubic-bezier(.16,1,
     <div class="split">
       <div></div>
       <div>
-        <p class="big" data-fill>My approach combines operational execution with process development: structured, traceable and repeatable ways of working that improve how an organisation runs.</p>
+        <p class="big" data-fill>My approach combines day-to-day execution with process development: structured, traceable and repeatable ways of working that make an organisation easier to run and easier to audit.</p>
         <div class="prose" data-r>
-          <p>I joined FECO in October 2025 on the commercial side. Purchasing became part of my work in March 2026, and in May 2026 I moved formally into General Services and Procurement. That path took me from client-facing work into the operational backbone of the company, and it gives me a view of both sides of a purchase: the commercial environment suppliers work in, and the discipline needed to run the buying well.</p>
-          <p>Today I work across procurement, supplier management, financial coordination, asset traceability and administrative processes. What interests me most is connecting purchasing, finance, inventory and operational needs into one coherent system.</p>
+          <p>I joined FECO in October 2025 on the commercial side. Purchasing became part of my work in March 2026, and in May 2026 I moved formally into Procurement and General Services. That path took me from client-facing work into the operational backbone of the company, and it gives me a view of both sides of a purchase: the commercial environment suppliers work in, and the discipline needed to buy well.</p>
+          <p>Today my work spans procurement, supplier management, payment coordination, inventory and asset records, and administrative processes. What interests me most is how these pieces connect into one coherent system.</p>
         </div>
         <div class="trio">
-          <div data-r style="--i:0"><span class="label">How I work</span><h3>Structure</h3><p>Turning one-off tasks into documented, repeatable processes.</p></div>
-          <div data-r style="--i:1"><span class="label">How I work</span><h3>Visibility</h3><p>Keeping records and spending traceable and easy to follow.</p></div>
-          <div data-r style="--i:2"><span class="label">How I work</span><h3>Continuous improvement</h3><p>Applying process-improvement methods to real business processes.</p></div>
+          <div data-r style="--i:0"><span class="label">How I work</span><h3>Structure</h3><p>Turning one-off requests into documented, repeatable procedures.</p></div>
+          <div data-r style="--i:1"><span class="label">How I work</span><h3>Visibility</h3><p>Keeping purchases, assets and payments traceable and easy to follow.</p></div>
+          <div data-r style="--i:2"><span class="label">How I work</span><h3>Continuous improvement</h3><p>Applying Six Sigma fundamentals to the workflows I use every day.</p></div>
         </div>
       </div>
     </div>
@@ -576,18 +687,17 @@ html.vt-jump::view-transition-new(root){animation:vt-in .95s cubic-bezier(.16,1,
     <div class="wrap">
       <div class="head">
         <p class="kicker" data-r><span class="num">02</span><span class="label">The route</span></p>
-        <div>
-          <h2 id="route-h" data-r>Where my work sits along <em>the supply chain.</em></h2>
-        </div>
+        <h2 id="route-h" data-r>Where my work sits along <em>the supply chain.</em></h2>
+        <p class="intro" data-r>The purchasing cycle I coordinate at FECO, in five connected stages, each one documented and handed on to the next.</p>
       </div>
     </div>
     <div class="wrap">
-      <ol class="track">
-        <li class="stop" data-r style="--i:0"><span class="num">01</span><h3>International purchasing</h3><p>Following international payments to Chinese business partners.</p></li>
-        <li class="stop" data-r style="--i:1"><span class="num">02</span><h3>Reception <span class="amp">&amp;</span> records</h3><p>One consolidated register of purchases and orders, with the scanned supporting documents attached.</p></li>
-        <li class="stop" data-r style="--i:2"><span class="num">03</span><h3>Supplier sourcing</h3><p>Requests for quotation, quotation comparison, and six supplier evaluation files.</p></li>
-        <li class="stop" data-r style="--i:3"><span class="num">04</span><h3>Stock <span class="amp">&amp;</span> assets</h3><p>Equipment assignments, transfers and stock reconciliation, with an asset coding roadmap for Odoo.</p></li>
-        <li class="stop" data-r style="--i:4"><span class="num">05</span><h3>Payments <span class="amp">&amp;</span> documents</h3><p>Payment documentation and financial procedures, coordinated with Condor DFC.</p></li>
+      <ol class="track" aria-labelledby="route-h">
+        <li class="stop" data-r style="--i:0"><span class="num">01</span><h3>Supplier sourcing <span class="amp">&amp;</span> evaluation</h3><p>Requests for quotation, quotation comparison and a structured annual evaluation of each supplier.</p></li>
+        <li class="stop" data-r style="--i:1"><span class="num">02</span><h3>Purchasing <span class="amp">&amp;</span> supplier coordination</h3><p>Purchase orders placed with suppliers and followed up on status and delivery.</p></li>
+        <li class="stop" data-r style="--i:2"><span class="num">03</span><h3>Reception <span class="amp">&amp;</span> documentation</h3><p>Receptions recorded against orders in a single register, with the supporting documents scanned and attached.</p></li>
+        <li class="stop" data-r style="--i:3"><span class="num">04</span><h3>Stock <span class="amp">&amp;</span> asset management</h3><p>Equipment assignments, transfers and stock reconciliation, with an asset codification structure prepared for Odoo.</p></li>
+        <li class="stop" data-r style="--i:4"><span class="num">05</span><h3>Financial coordination <span class="amp">&amp;</span> payments</h3><p>Payment documentation and bank payments coordinated with Condor DFC, international transfers to Chinese partners included.</p></li>
       </ol>
       <p class="route-end" data-r>Every step <em>traceable</em>, from the request to the payment.</p>
     </div>
@@ -605,25 +715,25 @@ html.vt-jump::view-transition-new(root){animation:vt-in .95s cubic-bezier(.16,1,
       <li class="role-row" data-r>
         <p class="when"><time datetime="2026-05">May 2026</time> – present<small>Purchasing since <time datetime="2026-03">March 2026</time></small></p>
         <div>
-          <h3>Chargé Achat <span class="amp">&amp;</span> MGX</h3>
+          <h3 lang="fr">Chargé Achat <span class="amp">&amp;</span> MGX</h3>
           <p class="where">SARL FECO Information Technology · Procurement <span class="amp">&amp;</span> General Services</p>
           <ul class="ticks">
-            <li>Coordinating procurement and general services operations, with supplier relations and sourcing at the centre</li>
-            <li>Coordinating payment documentation and financial procedures with Condor DFC, and following international payments to Chinese business partners</li>
+            <li>Sourcing suppliers through requests for quotation and quotation comparison, and evaluating them each year in structured evaluation files</li>
+            <li>Placing purchase orders, following them up with suppliers through to delivery, and recording receptions in the register of purchases and orders</li>
             <li>Maintaining inventory and asset records, including equipment assignments, transfers and stock reconciliation</li>
-            <li>Developing purchasing documentation, expense trackers and administrative workflows</li>
-            <li>Contributing to continuous improvement and the formalisation of operational procedures</li>
+            <li>Coordinating payment documentation and bank payment operations with Condor DFC, including international payments to Chinese business partners</li>
+            <li>Handling general services needs, and developing the expense trackers and written procedures that keep spending traceable</li>
           </ul>
         </div>
       </li>
       <li class="role-row" data-r>
         <p class="when"><time datetime="2025-10">Oct 2025</time> – <time datetime="2026-05">May 2026</time></p>
         <div>
-          <h3>Chargé Commercial / Sales Executive</h3>
-          <p class="where">SARL FECO Information Technology</p>
+          <h3><span lang="fr">Chargé Commercial</span> / Sales Executive</h3>
+          <p class="where">SARL FECO Information Technology · Sales</p>
           <ul class="ticks">
-            <li>Prepared four tender files, including ENTP and Sonatrach (submissions, not awards)</li>
-            <li>Supported commercial prospecting for MES, WMS and WCS solutions</li>
+            <li>Prepared four tender submissions, including the files for ENTP and Sonatrach (submissions, not awards)</li>
+            <li>Supported commercial prospecting for FECO’s manufacturing execution (MES), warehouse management (WMS) and warehouse control (WCS) solutions</li>
             <li>Created and configured FECO’s LinkedIn, Facebook and Google Business Profile presence, and helped maintain its online visibility</li>
           </ul>
         </div>
@@ -631,11 +741,11 @@ html.vt-jump::view-transition-new(root){animation:vt-in .95s cubic-bezier(.16,1,
     </ol>
     <dl class="figures">
       <div data-r style="--i:0"><dt class="label">Procurement operations</dt><dd data-count="12">12</dd></div>
-      <div data-r style="--i:1"><dt class="label">Total purchasing value</dt><dd><span data-count="8.76">8.76</span><small> M DZD</small></dd></div>
+      <div data-r style="--i:1"><dt class="label">Purchasing volume coordinated</dt><dd><span data-count="8.76">8.76</span><small> M DZD</small></dd></div>
       <div data-r style="--i:2"><dt class="label">Supplier evaluation files</dt><dd data-count="6">6</dd></div>
-      <div data-r style="--i:3"><dt class="label">Tender files prepared</dt><dd data-count="4">4</dd></div>
+      <div data-r style="--i:3"><dt class="label">Bank payment operations coordinated</dt><dd data-count="4">4</dd></div>
     </dl>
-    <p class="fine">Figures from my annual self-assessment, 15 October 2025 – 14 October 2026. Purchasing value: 8,759,173.17 DZD.</p>
+    <p class="fine">Reporting period: 15 October 2025 – 14 October 2026, as recorded in my annual self-assessment. Purchasing volume is the total value of the purchases I coordinated: 8,759,173.17 DZD.</p>
   </div>
 </section>
 
@@ -647,10 +757,10 @@ html.vt-jump::view-transition-new(root){animation:vt-in .95s cubic-bezier(.16,1,
       <h2 id="skills-h" data-r>What I bring <em>to a team.</em></h2>
     </div>
     <dl class="list" data-stagger>
-      <div><dt>Procurement <span class="amp">&amp;</span> supplier management</dt><dd>Procurement cycle management, supplier sourcing and evaluation, RFQs and quotation comparison, international procurement coordination.</dd></div>
-      <div><dt>Supply chain <span class="amp">&amp;</span> assets</dt><dd>Supplier coordination, inventory and stock management, asset traceability, operational documentation, cross-functional coordination.</dd></div>
+      <div><dt>Procurement <span class="amp">&amp;</span> supplier management</dt><dd>Procurement cycle management, supplier sourcing and evaluation, RFQs and quotation comparison, order follow-up, coordination of international purchases and payments.</dd></div>
+      <div><dt>Inventory <span class="amp">&amp;</span> assets</dt><dd>Inventory and stock management, asset identification and codification, equipment assignment records, stock reconciliation, operational documentation.</dd></div>
       <div><dt>Finance <span class="amp">&amp;</span> administration</dt><dd>Payment documentation, supplier invoice follow-up, expense tracking, bank payment coordination, accounting documentation, reconciliation support.</dd></div>
-      <div><dt>Process improvement <span class="amp">&amp;</span> digital</dt><dd>Workflow formalisation, continuous improvement, Six Sigma fundamentals, Odoo asset management, advanced operational use of Excel.</dd></div>
+      <div><dt>Process improvement <span class="amp">&amp;</span> digital</dt><dd>Workflow formalisation, Six Sigma fundamentals, Excel dashboards and trackers, asset codification prepared for Odoo.</dd></div>
     </dl>
     <p class="tools-line" data-r><span class="label">Tools</span>Microsoft Excel · Microsoft Office · Google Workspace · Odoo · ClickUp · HubSpot</p>
   </div>
@@ -667,7 +777,7 @@ html.vt-jump::view-transition-new(root){animation:vt-in .95s cubic-bezier(.16,1,
       <li><p class="when"><time datetime="2021">2021</time> – <time datetime="2023">2023</time></p><div><h3>Master’s — English Language Didactics</h3></div><p class="label">Education</p></li>
       <li><p class="when"><time datetime="2018">2018</time> – <time datetime="2021">2021</time></p><div><h3>Licence — English Language <span class="amp">&amp;</span> Literature</h3></div><p class="label">Education</p></li>
       <li><p class="when">Certification</p><div><h3>CSSC Six Sigma White Belt</h3><p>Fundamentals of process improvement, waste identification and structured problem-solving.</p></div><p class="label">Professional</p></li>
-      <li><p class="when">Training</p><div><h3>Finance <span class="amp">&amp;</span> COMEX</h3><p>Condor DFC. Financial procedures and international trade-related operations.</p></div><p class="label">Professional</p></li>
+      <li><p class="when">Training</p><div><h3>Finance <span class="amp">&amp;</span> COMEX</h3><p>With Condor DFC: financial procedures and international trade (COMEX) operations.</p></div><p class="label">Professional</p></li>
     </ul>
   </div>
 </section>
@@ -677,15 +787,88 @@ html.vt-jump::view-transition-new(root){animation:vt-in .95s cubic-bezier(.16,1,
   <div class="wrap">
     <div class="head">
       <p class="kicker" data-r><span class="num">06</span><span class="label">Selected work</span></p>
-      <h2 id="work-h" data-r>Things I have built <em>and delivered.</em></h2>
+      <h2 id="work-h" data-r>Work I have built <em>and delivered.</em></h2>
+      <p class="intro" data-r>Three projects in detail, then three in brief. Internal documents are described rather than shown, to protect company, supplier and financial information.</p>
     </div>
-    <ol class="cases">
-      <li data-r style="--i:0"><div class="case"><div class="case-top"><span class="num">01</span><span class="label">Procurement</span></div><h3>Supplier evaluation</h3><p>Scored six suppliers, wrote a justification for each score and ranked them in six evaluation files.</p></div></li>
-      <li data-r style="--i:1"><div class="case"><div class="case-top"><span class="num">02</span><span class="label">Analysis</span></div><h3>Excel dashboard</h3><p>A workbook covering supplier evaluations, 2026 purchasing activity and KPIs.</p></div></li>
-      <li data-r style="--i:2"><div class="case"><div class="case-top"><span class="num">03</span><span class="label">Records</span></div><h3>Register of Purchases and Orders</h3><p>One consolidated register, with the scanned supporting documents attached.</p></div></li>
-      <li data-r style="--i:0"><div class="case"><div class="case-top"><span class="num">04</span><span class="label">Assets</span></div><h3>Asset identification and Odoo roadmap</h3><p>An asset identification structure and a codification roadmap for Odoo, covering PDAs, NFC equipment, validators, SIM cards and IT equipment.</p></div></li>
-      <li data-r style="--i:1"><div class="case"><div class="case-top"><span class="num">05</span><span class="label">Commercial</span></div><h3>Tender files</h3><p>Four tender submissions, including ENTP and Sonatrach. These are submissions, not awards.</p></div></li>
-      <li data-r style="--i:2"><div class="case"><div class="case-top"><span class="num">06</span><span class="label">Digital</span></div><h3>FECO’s online presence</h3><p>Created and configured the company’s LinkedIn, Facebook and Google Business Profile.</p></div></li>
+
+    <div class="studies">
+      <!-- Case study 01 -->
+      <article class="study" aria-labelledby="cs1-h">
+        <div class="study-id" data-r>
+          <p class="kicker"><span class="num">01</span><span class="label">Procurement</span></p>
+          <p class="when">Completed<small>2026 evaluation cycle</small></p>
+        </div>
+        <div data-r style="--i:1">
+          <h3 id="cs1-h">Supplier Evaluation System</h3>
+          <dl class="study-body">
+            <div><dt class="label">Context</dt><dd>FECO reviews its suppliers once a year, with one evaluation file per supplier built on the company’s own template. The files have to be consistent enough to compare suppliers side by side.</dd></div>
+            <div><dt class="label">My contribution</dt><dd>I applied the same criteria and scoring scale to six suppliers, wrote a justification for every score, and ranked the suppliers against each other on the results.</dd></div>
+            <div><dt class="label">Deliverable</dt><dd>Six supplier evaluation files, one per supplier, each with its scores, written justifications and place in the comparative ranking.</dd></div>
+            <div><dt class="label">Operational value</dt><dd>Supplier decisions can be explained on documented evidence, and the same method can be repeated each year to follow how each supplier performs over time.</dd></div>
+          </dl>
+        </div>
+        <!-- Optional preview. To show one: export an anonymised extract (no supplier names, prices or amounts),
+             upload it next to index.html, replace the div.study-ph below with
+             <img src="preview-supplier-evaluation.png" alt="Anonymised extract of a supplier evaluation file" width="1600" height="900" loading="lazy">
+             and delete the word hidden from the figure tag. -->
+        <figure class="study-fig" hidden>
+          <div class="study-ph"><span class="label">Preview</span><span>Anonymised extract of a supplier evaluation file</span></div>
+          <figcaption>Anonymised extract. Supplier names, prices and amounts removed.</figcaption>
+        </figure>
+      </article>
+
+      <!-- Case study 02 -->
+      <article class="study" aria-labelledby="cs2-h">
+        <div class="study-id" data-r>
+          <p class="kicker"><span class="num">02</span><span class="label">Analysis</span></p>
+          <p class="when">Ongoing<small>Maintained through 2026</small></p>
+        </div>
+        <div data-r style="--i:1">
+          <h3 id="cs2-h">Procurement Dashboard 2026</h3>
+          <dl class="study-body">
+            <div><dt class="label">Context</dt><dd>Reporting on purchasing needs the year’s activity, the supplier results and the main indicators in one place, kept up to date as the year goes on.</dd></div>
+            <div><dt class="label">My contribution</dt><dd>I designed and built it in Excel, bringing together a tracker of 2026 purchasing activity, the supplier evaluation results and the main procurement KPIs.</dd></div>
+            <div><dt class="label">Deliverable</dt><dd>The Procurement Dashboard 2026, a single workbook that holds the year’s purchasing record and its indicators.</dd></div>
+            <div><dt class="label">Operational value</dt><dd>Consolidated visibility: the year’s purchasing can be followed and reported from one source, including for year-end reporting.</dd></div>
+          </dl>
+        </div>
+        <!-- Optional preview: a screenshot of the dashboard with amounts and supplier names blurred or removed.
+             Same steps as above, e.g. src="preview-procurement-dashboard.png". -->
+        <figure class="study-fig" hidden>
+          <div class="study-ph"><span class="label">Preview</span><span>Anonymised view of the procurement dashboard</span></div>
+          <figcaption>Anonymised view. Amounts and supplier names removed.</figcaption>
+        </figure>
+      </article>
+
+      <!-- Case study 03 -->
+      <article class="study" aria-labelledby="cs3-h">
+        <div class="study-id" data-r>
+          <p class="kicker"><span class="num">03</span><span class="label">Assets</span></p>
+          <p class="when">Structure delivered<small>Odoo integration planned</small></p>
+        </div>
+        <div data-r style="--i:1">
+          <h3 id="cs3-h">Asset Identification and Odoo Roadmap</h3>
+          <dl class="study-body">
+            <div><dt class="label">Context</dt><dd>FECO’s operational equipment, including PDAs, NFC equipment, validators, SIM cards and IT equipment, is assigned to people and transferred between them, so every item needs a clear identity and history.</dd></div>
+            <div><dt class="label">My contribution</dt><dd>I designed the identification and codification structure for these assets, and I maintain the inventory and assignment records: who holds each item, transfers and stock reconciliation.</dd></div>
+            <div><dt class="label">Deliverable</dt><dd>An asset identification structure, inventory and assignment records, and a roadmap for bringing the codification into Odoo. The Odoo integration itself is planned, not yet in place.</dd></div>
+            <div><dt class="label">Operational value</dt><dd>Equipment is identified consistently and can be traced to whoever holds it, and the codification is ready to carry into Odoo when the integration goes ahead.</dd></div>
+          </dl>
+        </div>
+        <!-- Optional preview: an extract of the codification structure with no serial numbers or names.
+             Same steps as above, e.g. src="preview-asset-codification.png". -->
+        <figure class="study-fig" hidden>
+          <div class="study-ph"><span class="label">Preview</span><span>Extract of the asset codification structure</span></div>
+          <figcaption>Extract. Serial numbers and names removed.</figcaption>
+        </figure>
+      </article>
+    </div>
+
+    <p class="label cases-h" id="brief-h" data-r>In brief</p>
+    <ol class="cases" start="4" aria-labelledby="brief-h">
+      <li data-r style="--i:0"><div class="case"><div class="case-top"><span class="num">04</span><span class="label">Records</span></div><h3>Register of Purchases and Orders</h3><p>One register for all purchases and orders, with the scanned supporting documents attached.</p></div></li>
+      <li data-r style="--i:1"><div class="case"><div class="case-top"><span class="num">05</span><span class="label">Commercial</span></div><h3>Tender submissions</h3><p>Four tender files prepared in my Sales Executive role, including ENTP and Sonatrach. Submissions, not awards.</p></div></li>
+      <li data-r style="--i:2"><div class="case"><div class="case-top"><span class="num">06</span><span class="label">Digital</span></div><h3>FECO’s online presence</h3><p>The company’s LinkedIn, Facebook and Google Business Profile pages, set up and configured during my sales role.</p></div></li>
     </ol>
   </div>
 </section>
@@ -702,26 +885,27 @@ html.vt-jump::view-transition-new(root){animation:vt-in .95s cubic-bezier(.16,1,
       <div>
         <p class="big" data-fill>My own LinkedIn newsletter on procurement, supply chain management, operational strategy, technology and digital transformation.</p>
         <div class="prose" data-r>
-          <p>It goes beyond day-to-day execution to look at the systems, decisions and ideas shaping modern supply chains. It is an independent, personal publication and not an official FECO publication.</p>
+          <p>It looks beyond day-to-day execution at the systems, decisions and ideas shaping modern supply chains. It is an independent, personal publication, not an official FECO publication.</p>
         </div>
         <p data-r style="margin-top:12px"><a class="ulink" href="https://www.linkedin.com/newsletters/supply-chain-co" target="_blank" rel="noopener noreferrer">Read it on LinkedIn<span class="sr"> (opens in a new tab)</span> <svg aria-hidden="true"><use href="#arrow"/></svg></a></p>
       </div>
     </div>
 
-    <div class="head" style="margin-top:var(--sec)">
+    <div class="head" id="direction" style="margin-top:var(--sec)">
       <p class="kicker" data-r><span class="num">08</span><span class="label">Direction</span></p>
       <h2 data-r id="dir-h">Where I am <em>heading.</em></h2>
     </div>
     <div class="split">
       <div></div>
       <div>
-        <p class="big" data-fill>I want to grow, step by step, toward broader supply chain responsibilities, connecting strategic thinking with operational execution.</p>
-        <ol class="steps" data-stagger aria-labelledby="dir-h">
-          <li>Developing effective procurement and supplier management systems</li>
-          <li>Mastering international procurement and supplier coordination</li>
-          <li>Bringing digital tools and automation into operational workflows</li>
-          <li>Improving inventory visibility and purchasing performance</li>
-          <li>Applying continuous improvement methods to real business processes</li>
+        <p class="big" data-fill>My direction is broader supply chain responsibility, and I am building toward it the practical way: through the procurement systems, supplier relationships and records I handle every day.</p>
+        <p class="label steps-h" id="focus-h" data-r>Current focus</p>
+        <ol class="steps" data-stagger aria-labelledby="focus-h">
+          <li>Building structured procurement systems</li>
+          <li>Strengthening supplier management</li>
+          <li>Connecting purchasing, finance and inventory</li>
+          <li>Improving asset visibility and operational traceability</li>
+          <li>Integrating digital tools into operational workflows</li>
         </ol>
       </div>
     </div>
@@ -756,7 +940,7 @@ html.vt-jump::view-transition-new(root){animation:vt-in .95s cubic-bezier(.16,1,
     <p class="wm" data-r aria-hidden="true"><span class="wm-l"><span>Abderraouffe</span></span> <span class="wm-l"><span><em>Larbi</em></span></span></p>
     <footer class="foot">
       <p>© <span class="year">2026</span> Abderraouffe Larbi</p>
-      <p>Chargé Achat <span class="amp">&amp;</span> MGX · Bordj Bou Arréridj, Algeria</p>
+      <p><span lang="fr">Chargé Achat <span class="amp">&amp;</span> MGX</span> · Bordj Bou Arréridj, Algeria</p>
       <p><a href="#top">Back to top ↑</a></p>
     </footer>
   </div>
@@ -1046,9 +1230,11 @@ html.vt-jump::view-transition-new(root){animation:vt-in .95s cubic-bezier(.16,1,
   var links = $$('.nav a.l'), byId = {};
   links.forEach(function (a) { byId[a.hash.slice(1)] = a; });
   byId.education = byId.skills;
+  byId.direction = byId.writing;
   var NAV = { fullW: 0, fullH: 60, miniW: 300, mobile: false, compact: false, hold: 0, hover: false };
   var LABELS = { top: ['', 'Home'], profile: ['01', 'Profile'], route: ['02', 'The route'], experience: ['03', 'Experience'], skills: ['04', 'Skills'],
-    education: ['05', 'Education'], work: ['06', 'Selected work'], writing: ['07', 'Writing'], contact: ['09', 'Contact'] };
+    education: ['05', 'Education'], work: ['06', 'Selected work'], writing: ['07', 'Writing'], direction: ['08', 'Direction'], contact: ['09', 'Contact'] };
+  var dirHead = document.getElementById('direction');
 
   root.classList.add('navjs');
   function measureNav() {
@@ -1178,8 +1364,11 @@ html.vt-jump::view-transition-new(root){animation:vt-in .95s cubic-bezier(.16,1,
     // which chapter sits under the nav right now (the last one whose top has passed it)
     var ci = 0;
     for (var i = 0; i < rects.length; i++) if (rects[i].top <= probe + 1) ci = i;
+    // Direction (08) lives inside the Writing chapter: name it once its title reaches the nav
+    var sid = sections[ci].id;
+    if (sid === 'writing' && dirHead && dirHead.getBoundingClientRect().top <= Math.max(probe + 1, 120)) sid = 'direction';
     nav.classList.toggle('on-deep', sections[ci].classList.contains('deep'));
-    setSection(sections[ci].id);
+    setSection(sid);
 
     if (!motion) return;
 
@@ -1389,12 +1578,13 @@ html.vt-jump::view-transition-new(root){animation:vt-in .95s cubic-bezier(.16,1,
   var icon = function (id) { return '<svg aria-hidden="true"><use href="#' + id + '"/></svg>'; };
   var CMDS = [
     { g: 'Go to', label: 'Profile', n: '01', id: 'profile', kw: 'about me approach' },
-    { g: 'Go to', label: 'The route', n: '02', id: 'route', kw: 'supply chain steps purchasing payments' },
-    { g: 'Go to', label: 'Experience', n: '03', id: 'experience', kw: 'roles feco sales figures' },
+    { g: 'Go to', label: 'The route', n: '02', id: 'route', kw: 'supply chain stages sourcing evaluation purchasing reception stock assets payments' },
+    { g: 'Go to', label: 'Experience', n: '03', id: 'experience', kw: 'roles feco sales tender figures kpi' },
     { g: 'Go to', label: 'Skills', n: '04', id: 'skills', kw: 'tools excel odoo' },
     { g: 'Go to', label: 'Education', n: '05', id: 'education', kw: 'master licence six sigma training' },
-    { g: 'Go to', label: 'Selected work', n: '06', id: 'work', kw: 'projects cases tender dashboard' },
-    { g: 'Go to', label: 'Writing', n: '07', id: 'writing', kw: 'newsletter supply chain & co direction' },
+    { g: 'Go to', label: 'Selected work', n: '06', id: 'work', kw: 'projects case studies supplier evaluation dashboard assets odoo tender' },
+    { g: 'Go to', label: 'Writing', n: '07', id: 'writing', kw: 'newsletter supply chain & co' },
+    { g: 'Go to', label: 'Direction', n: '08', id: 'direction', kw: 'current focus goals future heading' },
     { g: 'Go to', label: 'Contact', n: '09', id: 'contact', kw: 'email phone linkedin' },
     { g: 'Do', label: 'Copy email address', i: 'copy', kw: 'mail', run: function () { copyText(EMAIL, function () { toast('Email address copied'); }); } },
     { g: 'Do', label: 'Write an email', i: 'i-mail', hint: EMAIL, kw: 'mail', run: function () { location.href = 'mailto:' + EMAIL; } },
@@ -1531,11 +1721,24 @@ html.vt-jump::view-transition-new(root){animation:vt-in .95s cubic-bezier(.16,1,
   } else begin();
   if (document.fonts && document.fonts.addEventListener) document.fonts.addEventListener('loadingdone', relayout);
 
+  // Printing or saving as PDF: every block composed, every figure at its final value
+  window.addEventListener('beforeprint', function () {
+    $$('[data-r]').forEach(function (el) { el.classList.add('in'); if (io) io.unobserve(el); });
+    counted = true;
+    $$('[data-count]').forEach(function (el) { el.textContent = el.dataset.count; });
+  });
+
   // Arriving with #section in the address: land on the real start of that chapter
   if (location.hash && stack) {
     var target = document.getElementById(location.hash.slice(1));
     if (target) requestAnimationFrame(function () { scrollNow(targetY(target)); Y = T = window.scrollY; revealNow(); frame(); });
   }
+  // A #section typed into the address bar later: pinned chapters would mislead the browser, so place it here
+  if (stack) window.addEventListener('hashchange', function () {
+    var el = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+    if (!el || jumping) return;
+    stop(); scrollNow(targetY(el)); Y = T = window.scrollY; revealNow(); frame();
+  });
 
   frame();
 
